@@ -28,10 +28,12 @@ class RollbackCompleteHookHandlerTest extends MediaWikiIntegrationTestCase {
 
 	private function prepareMocks( bool $needsWikiPage, ?array $revSpec, ?array $rollbackRevisionSpec ): array {
 		if ( $needsWikiPage ) {
+			$title = $this->createMock( Title::class );
+			$title->method( 'getPrefixedText' )->willReturn( 'RollbackCompleteHookHandlerTest' );
 			$wikiPage = $this->createMock( WikiPage::class );
 			$wikiPage->method( 'getId' )->willReturn( 1 );
 			$wikiPage->method( 'getNamespace' )->willReturn( NS_MAIN );
-			$wikiPage->method( 'getTitle' )->willReturn( $this->createMock( Title::class ) );
+			$wikiPage->method( 'getTitle' )->willReturn( $title );
 		} else {
 			$wikiPage = null;
 		}

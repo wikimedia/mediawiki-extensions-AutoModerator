@@ -16,7 +16,7 @@ class AutoModeratorSendRevertTalkPageMsgJob extends Job {
 
 	private bool $isRetryable = true;
 	private int $revId;
-	private ?string $pageTitle;
+	private string $pageTitle;
 	private int $autoModeratorUserId;
 	private string $autoModeratorUserName;
 	private string $talkPageMessageHeader;

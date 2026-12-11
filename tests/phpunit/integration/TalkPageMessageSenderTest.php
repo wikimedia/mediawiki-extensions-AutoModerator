@@ -97,8 +97,10 @@ class TalkPageMessageSenderTest extends \MediaWikiIntegrationTestCase {
 			$this->getServiceContainer()->getContentLanguage(),
 			$this->createMock( LoggerInterface::class )
 		);
+		$title = $this->createMock( Title::class );
+		$title->method( 'getPrefixedText' )->willReturn( 'TalkPageMessageSenderTest' );
 		$talkPageMessageSender->insertAutoModeratorSendRevertTalkPageMsgJob(
-			$this->createMock( Title::class ),
+			$title,
 			$revId,
 			100,
 			$autoModeratorUser
@@ -112,7 +114,7 @@ class TalkPageMessageSenderTest extends \MediaWikiIntegrationTestCase {
 			'autoModeratorUserId' => 1,
 			'autoModeratorUserName' => 'AutoModerator',
 			'talkPageMessageHeader' => 'June 2026: AutoModerator reverted your edit',
-			'talkPageMessageEditSummary' => 'Notice of automated revert on [[]]',
+			'talkPageMessageEditSummary' => 'Notice of automated revert on [[TalkPageMessageSenderTest]]',
 			'falsePositiveReportPageTitle' => 'User:AutoModerator/False?action=edit&section=new&' .
 				'nosummary=true&preload=:/Preload&preloadparams%5B%5D=94&preloadparams%5B%5D=',
 			'namespace' => 0,
