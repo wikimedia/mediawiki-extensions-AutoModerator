@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"باران",
 			"شاه زمان پټان"
 		]
 	},
@@ -27,6 +28,6 @@
 	"communityconfiguration-automoderatormultilingual-automoderatormultilingualconfighelppagelink-url-label": "موخې‌وړ مخ",
 	"communityconfiguration-automoderatormultilingual-automoderatormultilingualconfiguserrevertsperpage-label": "په هر مخ د کارن پرڅټ‌گرځونې",
 	"communityconfiguration-automoderatormultilingual-automoderatormultilingualconfigskipuserrights-label": "کارن رښتې",
-	"communityconfiguration-automoderatormultilingual-automoderatormultilingualenablelogonlymode-control-label": "يوازې ننتلو ونگ‌ډول",
+	"communityconfiguration-automoderatormultilingual-automoderatormultilingualenablelogonlymode-control-label": "يوازې ننوتلو ونگ‌ډول",
 	"automoderator-config-validator-multilingual-threshold-not-number": "څوژبيزه بريد بايد يوه شمېره وي."
 }
