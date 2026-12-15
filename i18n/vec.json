@@ -1,0 +1,37 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"automoderator-config-validator-array-toobig": "$1 el ga masa ełementi (al màsimo $2 {{PLURAL:$2|ełemento consentìo|ełementi consentìi}})",
+	"automoderator-config-validator-contentmodel-mismatch": "Modeło de contegnùo mìa corispondente: el file de configurasion el ga da gaver el modeło de contegnùo JSON, catà $1",
+	"automoderator-config-validator-datatype-mismatch": "Se speta che <code>$1</code> el sia <code>$2</code>, ma el xe <code>$3</code>",
+	"automoderator-desc": "El anuła in automàtego i canbiamenti dannozi in baze al puntejo de un modeło de aprendimento automàtego.",
+	"automoderator-wiki-report-false-positive": "segnała un fałso pozitivo",
+	"automoderator-wiki-revert-edit-summary": "Avizo de anułasion automàtega su [[$1]]",
+	"communityconfiguration-automoderator-automoderatorskipuserrights-label": "Diriti utensa",
+	"communityconfiguration-automoderator-automoderatorenablerevisioncheck-control-label": "Automoderator el xe atìo",
+	"communityconfiguration-automoderator-automoderatoruseeditflagminor-control-label": "Łe anułasion de AutoModerator łe sarà considerà canbiamenti minori.",
+	"communityconfiguration-automoderator-automoderatorreverttalkpagemessageenabled-label": "Mesajo de ła pàjina de discusion",
+	"communityconfiguration-automoderator-automoderatorreverttalkpagemessageenabled-control-label": "El mesajo de ła pàjina de discusion el xe atìo",
+	"communityconfiguration-automoderator-automoderatorfalsepositivepagetitle-label": "Pàjina de segnałasion dei fałsi pozitivi",
+	"communityconfiguration-automoderator-title": "Automoderator",
+	"communityconfiguration-automoderator-automoderatorcautionlevel-option-very-cautious-label": "Prudensa màsima (predefinìo): sarà anułà el mìnimo dei canbiamenti, ma ła preçizion ła sarà ła pì alta.",
+	"communityconfiguration-automoderator-automoderatorcautionlevel-option-cautious-label": "Prudente: sarà anułà rełativamente pochi canbiamenti, ma ła preçizion ła sarà media.",
+	"communityconfiguration-automoderator-automoderatorcautionlevel-option-somewhat-cautious-label": "Poco prudente: sarà anułà rełativamente pì canbiamenti, ma ła preçizion ła sarà basa.",
+	"communityconfiguration-automoderator-automoderatorcautionlevel-option-less-cautious-label": "Prudensa mìnima: sarà anułà el màsimo dei canbiamenti, ma ła preçizion ła sarà ła pì basa.",
+	"communityconfiguration-automoderator-automoderatorcautionlevel-label": "Configura ła soja",
+	"communityconfiguration-automoderator-automoderatorenablerevisioncheck-label": "Automoderator",
+	"communityconfiguration-automoderator-automoderatoruseeditflagminor-label": "Canbiamenti minori",
+	"communityconfiguration-automoderator-automoderatorskipuserrights-description": "Indica i diriti utensa pai cuałi Automoderator no’l ga mai da anułar i canbiamenti de chi li detien.",
+	"communityconfiguration-automoderator-automoderatorenablebotflag-control-label": "Łe anułasion de Automoderator łe sarà considerà canbiamenti da bot.",
+	"communityconfiguration-automoderator-automoderatorenablebotflag-label": "Canbiamento da bot",
+	"communityconfiguration-automoderator-info-text": "Atension! I canbiamenti i gavarà efeto sùbito su tuta l’utensa de ła to comunità. El xe inportante èsar prudenti e proceder co atension. Descùti e riva a na deçizion cołetiva prima de canbiar ła configurasion.",
+	"communityconfiguration-automoderator-automoderatorcautionlevel-description": "Sta estension ła sfruta i modełi novi de risco de anułasion, che i całcoła un puntejo par ogni revizion che indica ła probabiłità che el canbiamento el gabia da èsar anułà. I modełi i suporta soło i projeti Wikipedia e i xe adestrà sul namespace prinsipałe (voze). Inposta na soja sora ła cuałe i canbiamenti i sarà anułà in automàtego. Co soje pì base se anuła pì canbiamenti, ma co manco preçizion; co soje pì alte se anuła manco canbiamenti, ma co pì preçizion.",
+	"communityconfiguration-automoderator-automoderatorreverttalkpagemessageenabled-description": "Dopo che Automoderator el anuła un canbiamento, se połe inviar in automàtego un mesajo inte ła pàjina de discusion de chi ga fato el canbiamento, par spiegarghe cossa che xe capità e fornir łigamenti utiłi.",
+	"communityconfiguration-automoderator-automoderatoruseeditflagminor-help-text": "[https://www.mediawiki.org/wiki/Help:Minor_edit Juto:Canbiamento minor]",
+	"communityconfiguration-automoderator-automoderatorenablebotflag-help-text": "[https://www.mediawiki.org/wiki/Manual:Bots#The_%22bot%22_flag Manuałe:Bot]",
+	"communityconfiguration-automoderator-description": "Configura łe inpostasion de Automoderator in modo che el modeło el posa identifegar e anułar i canbiamenti potensiałmente dannozi su Wikipedia.",
+	"automoderator-config-validator-userrights-not-allowed": "El dirito utensa $1 no’l eziste. Prova n’altro."
+}
