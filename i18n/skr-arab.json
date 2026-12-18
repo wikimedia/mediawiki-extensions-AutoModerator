@@ -1,12 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"communityconfiguration-automoderator-automoderatorskipuserrights-label": "حقوق صارف",
 	"communityconfiguration-automoderator-automoderatoruseeditflagminor-label": "معمولی تبدیلیاں",
 	"communityconfiguration-automoderator-automoderatoruseeditflagminor-help-text": "[https://www.mediawiki.org/wiki/Help:Minor_edit مدد:معمولی تبدیلی]",
 	"communityconfiguration-automoderator-automoderatorenablebotflag-help-text": "[https://www.mediawiki.org/wiki/Manual:Bots#The_%22bot%22_flag Manual:Bots]",
+	"automoderator-config-validator-user-reverts-per-page-not-number": "فی ورقہ ورتکار واپسیاں کیتے ݙتی قیمت نمبر کائنی، مہربانی کر تے کوئی ٻئی آزماؤ۔",
 	"communityconfiguration-automoderator-automoderatorhelppagelink-url-label": "منزل ورقہ"
 }
