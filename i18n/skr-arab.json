@@ -1,11 +1,38 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"automoderator-config-validator-array-toobig": "$1 وچ ٻہوں زیادہ شئیں ہن (زیادہ توں زیادہ $2 {{PLURAL:$2|اجازت ہے}})",
+	"automoderator-config-validator-contentmodel-mismatch": "مواد ماڈل عدم مطابقت: ترتیب فائل وچ JSON مواد ماڈل ہووݨ چاہیدا ہے، $1 ملیا",
+	"automoderator-config-validator-datatype-mismatch": "<code>$1</code> دے <code>$2</code> ہووݨ دی توقع اے، پر اے <code>$3</code> اے",
+	"automoderator-desc": "مشین لرننگ ماڈل دی اسکورنگ دی بنیاد تے خراب ترمیمیاں خودکار طور تے واپس گھندا اے۔",
+	"automoderator-wiki-report-false-positive": "غلط مثبت دی اطلاع ݙیو",
+	"automoderator-wiki-revert-edit-summary": "[[$1]] تے خودکار واپسی دا اطلاع",
 	"communityconfiguration-automoderator-automoderatorskipuserrights-label": "حقوق صارف",
+	"communityconfiguration-automoderator-automoderatorenablerevisioncheck-control-label": "Automoderator چالو اے",
+	"communityconfiguration-automoderator-automoderatoruseeditflagminor-control-label": "AutoModerator دیاں واپسیاں معمولی ترمیماں سمجھیاں ویسن۔",
+	"communityconfiguration-automoderator-automoderatorreverttalkpagemessageenabled-label": "ڳالھ مہاڑ دے ورقے دا سنیہا",
+	"communityconfiguration-automoderator-automoderatorreverttalkpagemessageenabled-control-label": "ڳالھ مہاڑ دے ورقے دا سنیہا چالو اے",
+	"communityconfiguration-automoderator-automoderatorfalsepositivepagetitle-label": "غلط مثبت اطلاع آلا ورقا",
+	"communityconfiguration-automoderator-title": "Automoderator",
+	"communityconfiguration-automoderator-automoderatorcautionlevel-option-very-cautious-label": "سب توں محتاط (طے شدہ): سب توں گھٹ ترمیماں واپس تھیسن، پر درستگی سب توں ودھیک ہوسی۔",
+	"communityconfiguration-automoderator-automoderatorcautionlevel-option-cautious-label": "محتاط: نسبتاً گھٹ ترمیماں واپس تھیسن، پر درستگی درمیانی ہوسی۔",
+	"communityconfiguration-automoderator-automoderatorcautionlevel-option-somewhat-cautious-label": "کجھ محتاط: نسبتاً ودھیک ترمیماں واپس تھیسن، پر درستگی گھٹ ہوسی۔",
+	"communityconfiguration-automoderator-automoderatorcautionlevel-option-less-cautious-label": "سب توں گھٹ احتیاط: سب توں ودھیک ترمیماں واپس تھیسن، پر درستگی سب توں گھٹ ہوسی۔",
+	"communityconfiguration-automoderator-automoderatorcautionlevel-label": "حد مقرر کرو",
+	"communityconfiguration-automoderator-automoderatorenablerevisioncheck-label": "Automoderator",
 	"communityconfiguration-automoderator-automoderatoruseeditflagminor-label": "معمولی تبدیلیاں",
+	"communityconfiguration-automoderator-automoderatorskipuserrights-description": "اوہ ورتݨ آلا حقاں دسو جنہاں دے حاملین دیاں ترمیماں Automoderator کݙاہیں واپس نہ کرے۔",
+	"communityconfiguration-automoderator-automoderatorenablebotflag-control-label": "Automoderator دیاں واپسیاں بوٹ ترمیماں سمجھیاں ویسن۔",
+	"communityconfiguration-automoderator-automoderatorenablebotflag-label": "بوٹ ترمیم",
+	"communityconfiguration-automoderator-info-text": "انتباہ! جݙاں تبدیلیاں کیتیاں ویندیاں ہن، اے فوراً تُہاݙی برادری دے سارے ورتݨ آلیاں تے اثر پائیسی۔ احتیاط تے سوچ سمجھ نال کم کرݨا اہم اے۔ ترتیب دیاں تبدیلیاں کرݨ توں پہلے ڳالھ مہاڑ کرو تے اجتماعی فیصلے تے پڄو۔",
+	"communityconfiguration-automoderator-automoderatorcautionlevel-description": "اے توسیع نویں واپسی خطرہ ماڈل ورتیندی اے جیڑھے ہر نسخے واسطے اسکور ڳݨ سڳدے ہن جیڑھا ݙسیندا اے جو ترمیم واپس گھنݨ دا کتنا امکان اے۔ ماڈل صرف وکیپیڈیا منصوبیاں دی تائید کریندے ہن تے اصل (مضمون) ناں جاہ تے تربیت یافتہ ہن۔ حد مقرر کرو، جیندے توں اُتے ترمیماں خودکار طور تے واپس تھی ویسن۔ گھٹ حداں دا مطلب اے جو ودھیک ترمیماں واپس تھیسن، پر درستگی گھٹ ہوسی، جݙاں جو اُچیاں حداں نال گھٹ ترمیماں واپس تھیسن، پر بہتر درستگی نال۔",
+	"communityconfiguration-automoderator-automoderatorreverttalkpagemessageenabled-description": "Automoderator دے ترمیم واپس گھنݨ دے بعد، ایڈیٹر کوں خودکار طور تے ڳالھ مہاڑ دے ورقے دا سنیہا بھیجا ونڄ سڳدا اے، جیڑھا سمجھیندا اے جو کیا تھیا تے مددگار لنک ݙیندا اے۔",
 	"communityconfiguration-automoderator-automoderatoruseeditflagminor-help-text": "[https://www.mediawiki.org/wiki/Help:Minor_edit مدد:معمولی تبدیلی]",
-	"communityconfiguration-automoderator-automoderatorenablebotflag-help-text": "[https://www.mediawiki.org/wiki/Manual:Bots#The_%22bot%22_flag Manual:Bots]"
+	"communityconfiguration-automoderator-automoderatorenablebotflag-help-text": "[https://www.mediawiki.org/wiki/Manual:Bots#The_%22bot%22_flag Manual:Bots]",
+	"communityconfiguration-automoderator-description": "Automoderator سیٹنگاں مقرر کرو، تاں جو ماڈل Wikipedia تے ممکنہ خراب ترمیماں سُنڄاݨ تے واپس کر سڳے۔",
+	"automoderator-config-validator-userrights-not-allowed": "ورتݨ آلا حق $1 موجود کائنی۔ براہ کرم ٻیا آزماؤ۔"
 }
