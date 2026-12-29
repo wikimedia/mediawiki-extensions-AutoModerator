@@ -1,7 +1,9 @@
 {
 	"@metadata": {
 		"authors": [
-			"Jeeputer"
+			"Jeeputer",
+			"LProfo"
 		]
-	}
+	},
+	"communityconfiguration-automoderator-automoderatorcautionlevel-label": "پیکربندی آستانه"
 }
